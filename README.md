@@ -27,7 +27,7 @@ Video calls rely on WebRTC: peer connections, signaling, and media streams.
 
 ## 🌍 Live Demo 🔗 Try it here: https://yeetchat.onrender.com  
 Use Demo ID and Password -   
-Email : demo@gmai.com  
+Email : demo@yeetchat.com  
 password : demo@1  
 
 ## ⚡ Installation & Setup  
